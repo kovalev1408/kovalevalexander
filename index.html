@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Александр Ковалёв — консалтинг-менеджер</title>
+  <meta name="description" content="Александр Ковалёв, консалтинг-менеджер: стратегия и выход на рынок, управление проектами, финансовое моделирование.">
+  <meta name="theme-color" content="#0F0B09">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Александр Ковалёв — консалтинг-менеджер">
+  <meta property="og:description" content="Вывожу бизнес на рынки, где готовых решений нет.">
+  <!-- Картинка для превью ссылки в ВК/Telegram: сделать JPG 1200×630 и указать абсолютный адрес после публикации:
+  <meta property="og:image" content="https://АДРЕС-САЙТА/assets/og-image.jpg"> -->
+
+  <!-- Класс motion включает анимации. Без него (нет JS, prefers-reduced-motion,
+       GSAP не загрузился за 4 с) сайт сразу показывается целиком. -->
+  <script>
+    (function (d) {
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        d.classList.add('motion');
+        setTimeout(function () { if (!window.__motionStarted) d.classList.remove('motion'); }, 4000);
+      }
+    })(document.documentElement);
+  </script>
+
+  <!-- Всё своё, без внешних CDN: шрифты в assets/fonts, GSAP в assets/vendor.
+       Шрифты первого экрана подгружаем заранее. -->
+  <link rel="preload" href="assets/fonts/oranienbaum-normal-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/montserrat-normal-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- GSAP 3.15.1 (gsap, ScrollTrigger, SplitText) — локальные копии, сверены по sha384 с jsDelivr -->
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="assets/vendor/SplitText.min.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <!-- Иконки: один раз здесь, дальше <svg><use href="#i-…"/></svg> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2c.6 6 4 9.4 10 10-6 .6-9.4 4-10 10-.6-6-4-9.4-10-10 6-.6 9.4-4 10-10z" fill="currentColor"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h17M14 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></g></symbol>
+    <!-- Логотипы ВКонтакте и Telegram — Simple Icons (CC0) -->
+    <symbol id="i-vk" viewBox="0 0 24 24"><path d="m9.489.004.729-.003h3.564l.73.003.914.01.433.007.418.011.403.014.388.016.374.021.36.025.345.03.333.033c1.74.196 2.933.616 3.833 1.516.9.9 1.32 2.092 1.516 3.833l.034.333.029.346.025.36.02.373.025.588.012.41.013.644.009.915.004.98-.001 3.313-.003.73-.01.914-.007.433-.011.418-.014.403-.016.388-.021.374-.025.36-.03.345-.033.333c-.196 1.74-.616 2.933-1.516 3.833-.9.9-2.092 1.32-3.833 1.516l-.333.034-.346.029-.36.025-.373.02-.588.025-.41.012-.644.013-.915.009-.98.004-3.313-.001-.73-.003-.914-.01-.433-.007-.418-.011-.403-.014-.388-.016-.374-.021-.36-.025-.345-.03-.333-.033c-1.74-.196-2.933-.616-3.833-1.516-.9-.9-1.32-2.092-1.516-3.833l-.034-.333-.029-.346-.025-.36-.02-.373-.025-.588-.012-.41-.013-.644-.009-.915-.004-.98.001-3.313.003-.73.01-.914.007-.433.011-.418.014-.403.016-.388.021-.374.025-.36.03-.345.033-.333c.196-1.74.616-2.933 1.516-3.833.9-.9 2.092-1.32 3.833-1.516l.333-.034.346-.029.36-.025.373-.02.588-.025.41-.012.644-.013.915-.009ZM6.79 7.3H4.05c.13 6.24 3.25 9.99 8.72 9.99h.31v-3.57c2.01.2 3.53 1.67 4.14 3.57h2.84c-.78-2.84-2.83-4.41-4.11-5.01 1.28-.74 3.08-2.54 3.51-4.98h-2.58c-.56 1.98-2.22 3.78-3.8 3.95V7.3H10.5v6.92c-1.6-.4-3.62-2.34-3.71-6.92Z" fill="currentColor"/></symbol>
+    <symbol id="i-telegram" viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z" fill="currentColor"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M5 21V3"/><path d="M5 4h13l-3 4.5 3 4.5H5"/></g></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="16"/><path d="M3 10h18M8 3v4M16 3v4M7 14h4M7 17h7"/></g></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-7"/></g></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></g></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M14 3H5v18h14V8z"/><path d="M14 3v5h5M8.5 14.5l2.5 2.5 4.5-5"/></g></symbol>
+    <symbol id="i-talk" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M3 4h12v9H8l-4 3v-3H3z"/><path d="M15 8h6v9h-1v3l-4-3h-5v-4"/></g></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="topbar container">
+    <a class="topbar__role" href="#top">Александр Ковалёв<span class="topbar__sep"> · </span><span class="topbar__job">Консалтинг-менеджер</span></a>
+    <nav class="nav" aria-label="Разделы сайта">
+      <a href="#cases">Проекты</a>
+      <a href="#approach">Подход</a>
+      <a href="#about">Обо мне</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ===== Первый экран ===== -->
+    <section id="top" class="hero">
+      <div class="container hero__inner">
+        <p class="hero__word" aria-hidden="true">Портфолио</p>
+
+        <div class="hero__row">
+          <!-- Фото без фона (WebP с прозрачностью) поверх огромного слова, стоит на верхней линии рамки -->
+          <figure class="hero__person">
+            <img src="assets/alexander-cutout.webp" alt="Александр Ковалёв — консалтинг-менеджер" width="896" height="1199" fetchpriority="high">
+          </figure>
+
+          <div class="hero__left">
+            <h1 class="hero__title hero__in">Вывожу бизнес на&nbsp;рынки, где готовых решений нет</h1>
+            <a class="pill hero__in" href="#contact">Открыт для проектов <svg class="pill__star" width="14" height="14" aria-hidden="true"><use href="#i-star"/></svg></a>
+            <p class="signature" aria-hidden="true">Александр Ковалёв</p>
+          </div>
+
+          <div class="hero__right">
+            <p class="hero__lead hero__in">Менеджер по образованию, аналитик проектов по опыту, консультант по призванию. Помогаю компаниям принимать решения, когда правила игры меняются быстрее, чем бизнес-планы.</p>
+            <p class="hero__place hero__in">
+              <span>Работаю удалённо<br>и на выезде</span>
+              <span class="icon-ring"><svg width="22" height="22" aria-hidden="true"><use href="#i-globe"/></svg></span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="frame">
+
+        <!-- ===== Проекты ===== -->
+        <section id="cases" class="panel" aria-labelledby="cases-title">
+          <div class="panel__head">
+            <h2 class="panel__label" id="cases-title">Избранные проекты <svg width="12" height="12" aria-hidden="true"><use href="#i-star"/></svg></h2>
+            <a class="panel__link" href="#contact">Обсудить проект <svg width="22" height="22" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+
+          <article class="case case--featured reveal">
+            <div class="case__head">
+              <span class="case__num" aria-hidden="true">01</span>
+              <div>
+                <h3 class="case__title">Cupra: выход на&nbsp;российский рынок в&nbsp;условиях санкций</h3>
+                <p class="case__sub">Автомобильная отрасль · <span class="case__now">Текущий проект</span></p>
+              </div>
+            </div>
+            <div class="case__body">
+              <p class="case__text">Руковожу проектом по выводу автомобильного бренда на рынок, где изменились логистика, расчёты, сервис и регулирование. Задача — построить модель, которая работает в новых условиях и остаётся юридически чистой.</p>
+              <ul class="points">
+                <li><strong>Анализ рынка и позиционирование</strong><span>Ёмкость сегмента, конкуренты, ценовой коридор.</span></li>
+                <li><strong>Правовой и комплаенс-контур</strong><span>Работа с юристами по ограничениям и рискам.</span></li>
+                <li><strong>Цепочка поставок и сервис</strong><span>Модели поставок, запчасти, гарантийное обслуживание.</span></li>
+                <li><strong>Дилерская сеть</strong><span>Отбор партнёров и стандарты продаж.</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <div class="cases">
+            <article class="case reveal">
+              <div class="case__head">
+                <span class="case__num" aria-hidden="true">02</span>
+                <div>
+                  <h3 class="case__title">Перестройка сети дистрибуции производителя стройматериалов</h3>
+                  <p class="case__sub">Дистрибуция · 2023</p>
+                </div>
+              </div>
+              <p class="case__figure"><span class="case__value">−18%</span><span class="case__caption">логистические затраты за год</span></p>
+              <p class="case__text">Пересобрали складскую карту и маршруты под новых поставщиков. Логистические затраты снизились на 18% за год.</p>
+            </article>
+            <article class="case reveal">
+              <div class="case__head">
+                <span class="case__num" aria-hidden="true">03</span>
+                <div>
+                  <h3 class="case__title">ТЭО локализации производства автокомпонентов</h3>
+                  <p class="case__sub">Автокомпоненты · 2022</p>
+                </div>
+              </div>
+              <p class="case__figure"><span class="case__value">3</span><span class="case__caption">площадки в&nbsp;сравнении</span></p>
+              <p class="case__text">Оценили три площадки и сценарии загрузки, нашли технологического партнёра. Проект получил финансирование.</p>
+            </article>
+            <article class="case reveal">
+              <div class="case__head">
+                <span class="case__num" aria-hidden="true">04</span>
+                <div>
+                  <h3 class="case__title">Проектный офис для регионального девелопера</h3>
+                  <p class="case__sub">Девелопмент · 2021</p>
+                </div>
+              </div>
+              <p class="case__figure"><span class="case__value">12</span><span class="case__caption">объектов под единым контролем</span></p>
+              <p class="case__text">Внедрили единую систему контроля сроков и бюджетов по 12 объектам. Срывы графика сократились вдвое.</p>
+            </article>
+            <article class="case reveal">
+              <div class="case__head">
+                <span class="case__num" aria-hidden="true">05</span>
+                <div>
+                  <h3 class="case__title">Due diligence при покупке сети автосалонов</h3>
+                  <p class="case__sub">M&amp;A · 2019</p>
+                </div>
+              </div>
+              <p class="case__figure"><span class="case__value">−11%</span><span class="case__caption">к&nbsp;стоимости сделки</span></p>
+              <p class="case__text">Финансовая и операционная проверка 9 дилерских центров. Пересмотр условий сделки сэкономил клиенту 11% стоимости.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===== Подход + Компетенции ===== -->
+        <div class="trio">
+          <section id="approach" class="panel process" aria-labelledby="approach-title">
+            <div class="panel__head">
+              <h2 class="panel__label" id="approach-title">Как я работаю <svg width="12" height="12" aria-hidden="true"><use href="#i-star"/></svg></h2>
+            </div>
+            <ol class="steps">
+              <li class="step reveal"><span class="step__num" aria-hidden="true">01</span><div><h3>Диагностика</h3><p>Разбираюсь в задаче, данных и ограничениях.</p></div></li>
+              <li class="step reveal"><span class="step__num" aria-hidden="true">02</span><div><h3>Модель</h3><p>Сценарии, расчёты, риски — в цифрах.</p></div></li>
+              <li class="step reveal"><span class="step__num" aria-hidden="true">03</span><div><h3>Решение</h3><p>План действий, понятный команде и собственнику.</p></div></li>
+              <li class="step reveal"><span class="step__num" aria-hidden="true">04</span><div><h3>Запуск</h3><p>Сопровождаю внедрение до результата.</p></div></li>
+            </ol>
+          </section>
+
+          <div class="ornament" aria-hidden="true">
+            <svg class="ornament__arc" viewBox="0 0 200 400" preserveAspectRatio="none"><path d="M200 2 A198 198 0 0 0 200 398" fill="none" stroke="currentColor" stroke-width="1" vector-effect="non-scaling-stroke"/></svg>
+            <svg class="ornament__star" width="40" height="40"><use href="#i-star"/></svg>
+            <p class="ornament__text">Продуманный процесс — для&nbsp;измеримого результата.</p>
+          </div>
+
+          <section id="skills" class="panel skills" aria-labelledby="skills-title">
+            <div class="panel__head">
+              <h2 class="panel__label" id="skills-title">Компетенции <svg width="12" height="12" aria-hidden="true"><use href="#i-star"/></svg></h2>
+            </div>
+            <ul class="tools">
+              <li class="tool reveal"><svg class="tool__icon" width="26" height="26" aria-hidden="true"><use href="#i-flag"/></svg><div><h3>Выход на рынок</h3><p>Стратегия, позиционирование, модель продаж и партнёрств.</p></div></li>
+              <li class="tool reveal"><svg class="tool__icon" width="26" height="26" aria-hidden="true"><use href="#i-calendar"/></svg><div><h3>Управление проектами</h3><p>Проектные офисы, контроль сроков, бюджетов и рисков.</p></div></li>
+              <li class="tool reveal"><svg class="tool__icon" width="26" height="26" aria-hidden="true"><use href="#i-chart"/></svg><div><h3>Финансовое моделирование</h3><p>ТЭО, инвестиционный анализ, сценарии и стресс-тесты.</p></div></li>
+              <li class="tool reveal"><svg class="tool__icon" width="26" height="26" aria-hidden="true"><use href="#i-search"/></svg><div><h3>Анализ рынков</h3><p>Ёмкость, конкуренция, ценообразование, спрос.</p></div></li>
+              <li class="tool reveal"><svg class="tool__icon" width="26" height="26" aria-hidden="true"><use href="#i-doc"/></svg><div><h3>Сделки и due diligence</h3><p>Проверка активов, подготовка к переговорам.</p></div></li>
+              <li class="tool reveal"><svg class="tool__icon" width="26" height="26" aria-hidden="true"><use href="#i-talk"/></svg><div><h3>Переговоры</h3><p>С партнёрами, дилерами, поставщиками и инвесторами.</p></div></li>
+            </ul>
+          </section>
+        </div>
+
+        <!-- ===== Обо мне ===== -->
+        <section id="about" class="panel about" aria-labelledby="about-title">
+          <div class="panel__head">
+            <h2 class="panel__label" id="about-title">Обо мне <svg width="12" height="12" aria-hidden="true"><use href="#i-star"/></svg></h2>
+          </div>
+          <div class="about__row">
+            <div class="about__intro reveal">
+              <p class="about__statement">Цифры — чтобы понять. Люди — чтобы сделать.</p>
+              <p class="about__text">Мне 48. Начинал с классического менеджмента, затем почти два десятилетия работал аналитиком проектов: финансовые модели, оценка рисков, контроль сроков и бюджетов. Сегодня соединяю этот опыт в консалтинге — от первой гипотезы до запуска.</p>
+            </div>
+            <ul class="stats">
+              <li class="stat reveal"><strong class="stat__value"><span class="stat__num">25</span>+</strong><span class="stat__label">лет в управлении и аналитике проектов</span></li>
+              <li class="stat reveal"><strong class="stat__value"><span class="stat__num">40</span>+</strong><span class="stat__label">завершённых проектов</span></li>
+              <li class="stat reveal"><strong class="stat__value"><span class="stat__num">6</span></strong><span class="stat__label">отраслей: авто, ритейл, девелопмент, промышленность</span></li>
+            </ul>
+          </div>
+          <ol class="timeline">
+            <li class="timeline__item reveal">
+              <p class="timeline__years">2018 — н. в.</p>
+              <h3>Консалтинг-менеджер</h3>
+              <p>Стратегии выхода на рынок, реструктуризация, сопровождение сделок.</p>
+            </li>
+            <li class="timeline__item reveal">
+              <p class="timeline__years">2000 — 2018</p>
+              <h3>Аналитик проектов</h3>
+              <p>Инвестиционный анализ, ТЭО, проектные офисы в промышленности и девелопменте.</p>
+            </li>
+            <li class="timeline__item reveal">
+              <p class="timeline__years">1995 — 2000</p>
+              <h3>Менеджмент организации</h3>
+              <p>Высшее образование. Стратегия, финансы, управление изменениями.</p>
+            </li>
+          </ol>
+        </section>
+
+        <!-- ===== Контакты ===== -->
+        <section id="contact" class="panel contact" aria-labelledby="contact-title">
+          <div class="contact__hello">
+            <h2 class="contact__title" id="contact-title">Есть сложная задача?</h2>
+            <p class="script" aria-hidden="true">Обсудим</p>
+          </div>
+          <div class="contact__open">
+            <p class="contact__label">Сейчас открыт для новых проектов</p>
+            <p class="contact__lead">Расскажите о задаче — отвечу в течение дня.</p>
+            <a class="pill" href="https://t.me/kovalev1408">Написать в Telegram <svg class="pill__star" width="14" height="14" aria-hidden="true"><use href="#i-star"/></svg></a>
+          </div>
+          <ul class="contact__list">
+            <li><svg width="20" height="20" aria-hidden="true"><use href="#i-vk"/></svg><a href="https://vk.com/alex79_ru">ВКонтакте <span class="contact__nick">alex79_ru</span></a></li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="#i-telegram"/></svg><a href="https://t.me/kovalev1408">Telegram <span class="contact__nick">@kovalev1408</span></a></li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="#i-pin"/></svg><span>Удалённо и на выезде</span></li>
+          </ul>
+        </section>
+
+        <p class="thanks">Спасибо, что заглянули <svg width="12" height="12" aria-hidden="true"><use href="#i-star"/></svg></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="copyright container">
+    <p>© 2026 Александр Ковалёв · Консалтинг-менеджер</p>
+    <p>Работаю удалённо и на выезде</p>
+  </footer>
+</body>
+</html>
